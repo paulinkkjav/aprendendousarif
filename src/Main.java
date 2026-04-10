@@ -1,13 +1,28 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-  //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-  // to see how IntelliJ IDEA suggests fixing it.
-  IO.println(String.format("Hello and welcome!"));
 
-  for (int i = 1; i <= 5; i++) {
-    //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-    // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-    IO.println("i = " + i);
-  }
+public class Main {
+
+    public static void main(String[] args) {
+
+        boolean Estuda = false;
+        boolean idoso = false;
+        double valor = 12.99;
+
+        if (Estuda) {
+            System.out.println("Você recebe um desconto de 5% por ser estudante!");
+            valor *= 0.95;
+        } else {
+            valor *= 1;
+        }
+        if (idoso) {
+            System.out.println("Você recebe um desconto de 10% por ser idoso!");
+            valor *= 0.90; }
+
+        else{
+            valor *= 1;
+
+
+
+            System.out.printf("O valor final do ingresso é igual a: $%.2f", valor);
+        }
+    }
 }
